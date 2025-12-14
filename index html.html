@@ -1,0 +1,1185 @@
+html
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tickson Betting Affiliates - Promo Codes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #FF6B35;
+            --primary-dark: #E55A2B;
+            --secondary: #00CED1;
+            --accent: #FFD166;
+            --success: #06D6A0;
+            --warning: #FFD166;
+            --danger: #EF476F;
+            --dark: #073B4C;
+            --light: #F8F9FA;
+            --card-bg: #FFFFFF;
+            --text: #333333;
+            --text-light: #666666;
+            --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            --gradient-primary: linear-gradient(135deg, #FF6B35 0%, #FF8E53 100%);
+            --gradient-secondary: linear-gradient(135deg, #00CED1 0%, #20B2AA 100%);
+            --gradient-accent: linear-gradient(135deg, #FFD166 0%, #FFE8A0 100%);
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: var(--card-bg);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            background: var(--gradient-primary);
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+        }
+        
+        .logo h1 {
+            font-size: 26px;
+            font-weight: 700;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            background: rgba(255, 107, 53, 0.1);
+            color: var(--primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        
+        .nav-links a:hover::after {
+            width: 80%;
+        }
+        
+        .admin-btn {
+            background: var(--gradient-primary);
+            color: white !important;
+            padding: 10px 20px !important;
+            border-radius: 10px !important;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+        }
+        
+        .admin-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 100px 0 60px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 107, 53, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 206, 209, 0.15) 0%, transparent 50%);
+            z-index: -1;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--gradient-accent);
+            color: #333;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(255, 209, 102, 0.3);
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        /* Promo Grid */
+        .section-title {
+            text-align: center;
+            margin: 60px 0 40px;
+            font-size: 2.5rem;
+            color: var(--dark);
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-primary);
+        }
+        
+        .brand {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-weight: 700;
+            color: white;
+            font-size: 14px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 15px;
+            background: rgba(255, 107, 53, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-size: 24px;
+        }
+        
+        .title {
+            font-size: 20px;
+            margin: 0 0 15px 0;
+            color: var(--dark);
+        }
+        
+        .desc {
+            color: var(--text-light);
+            font-size: 15px;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .promo-container {
+            background: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+            padding: 15px;
+            border-radius: 12px;
+            margin: 20px 0;
+            border: 2px dashed rgba(255, 107, 53, 0.3);
+        }
+        
+        .promo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding: 12px;
+        }
+        
+        .promo code {
+            letter-spacing: 2px;
+            font-family: 'Courier New', monospace;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .actions {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 12px 24px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            font-size: 15px;
+            font-family: inherit;
+        }
+        
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+        }
+        
+        .btn-whatsapp {
+            background: var(--gradient-secondary);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 206, 209, 0.3);
+        }
+        
+        .btn-whatsapp:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 206, 209, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255, 107, 53, 0.1);
+        }
+        
+        .copy {
+            background: transparent;
+            border: 2px solid var(--secondary);
+            color: var(--secondary);
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .copy:hover {
+            background: rgba(0, 206, 209, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        /* Contact Cards */
+        .contact-section {
+            margin: 80px 0;
+        }
+        
+        .contact-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .contact-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 5px solid var(--primary);
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 20px;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: white;
+            font-size: 32px;
+            box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+        }
+        
+        .contact-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark);
+            font-size: 22px;
+        }
+        
+        .contact-card p {
+            color: var(--text-light);
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+        
+        .phone-number {
+            display: inline-block;
+            background: rgba(255, 107, 53, 0.1);
+            padding: 12px 25px;
+            border-radius: 10px;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 18px;
+            margin: 15px 0;
+        }
+        
+        /* Admin Panel */
+        .admin-panel {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            padding: 20px;
+            overflow-y: auto;
+            backdrop-filter: blur(5px);
+        }
+        
+        .admin-content {
+            background: white;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 25px;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        .close-admin {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--danger);
+            color: white;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        
+        .close-admin:hover {
+            transform: rotate(90deg);
+            background: #d43f57;
+        }
+        
+        .admin-form {
+            background: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border: 2px solid rgba(255, 107, 53, 0.2);
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--dark);
+            font-weight: 600;
+        }
+        
+        input, select {
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            border: 2px solid #E9ECEF;
+            background: white;
+            color: var(--text);
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.2);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+            margin-top: 80px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-section h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-section p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary);
+            padding-left: 10px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 14px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(-20px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.6s ease forwards;
+        }
+        
+        .card:nth-child(1) { animation-delay: 0.1s; }
+        .card:nth-child(2) { animation-delay: 0.2s; }
+        .card:nth-child(3) { animation-delay: 0.3s; }
+        .card:nth-child(4) { animation-delay: 0.4s; }
+        .card:nth-child(5) { animation-delay: 0.5s; }
+        
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: var(--success);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            z-index: 10000;
+            transition: transform 0.4s ease;
+        }
+        
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h1>TICKSON BETTING AFFILIATES</h1>
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#promos">Promo Codes</a></li>
+                    <li><a href="#contact">Wasiliana</a></li>
+                    <li><a href="#" id="admin-toggle" class="admin-btn">
+                        <i class="fas fa-cog"></i> Admin Panel
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-shield-alt"></i> Official Agent - 1xBet / Melbet / 888Starz
+                </div>
+                <h1>Pata Bonus Kubwa Kupitia Promo Codes Zetu</h1>
+                <p>Jiunge na kampuni bora za betting kwa promo codes maalum. Pata bonus ya kwanza ya kuweka dau na zaidi. Updates kila siku!</p>
+                <div class="hero-actions">
+                    <a href="#promos" class="btn btn-primary">
+                        <i class="fas fa-tags"></i> Angalia Promo Zote
+                    </a>
+                    <a href="#contact" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Wasiliana Sasa
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Promo Codes Section -->
+        <h2 class="section-title" id="promos">Promo Codes Za Leo</h2>
+        <div class="grid" id="promo-grid">
+            <!-- Promo codes zitaongezwa hapa kwa JavaScript -->
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-section" id="contact">
+            <h2 class="section-title">Wasiliana Nasi Moja kwa Moja</h2>
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>Kwa Maswali ya Affiliates</h3>
+                    <p>Tuma ujumbe kwa namba hii kwa maswali yoyote kuhusu kuwa affiliate au promo codes</p>
+                    <div class="phone-number">0657410718</div>
+                    <a href="https://wa.me/message/QYQBEKJ4XMM5O1" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Tuma Ujumbe WhatsApp
+                    </a>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Kwa Deposite na Withdraw</h3>
+                    <p>Wasiliana na wakala wetu kwa msaada wa kuweka pesa na kutoa kwenye akaunti yako</p>
+                    <div class="phone-number">+255 654 778 055</div>
+                    <a href="https://wa.me/message/XQ4SPDU3CYZGO1" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Tuma Ujumbe WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div class="admin-panel" id="admin-panel">
+        <div class="admin-content">
+            <button class="close-admin" id="close-admin">×</button>
+            <h2 class="section-title">Admin Panel</h2>
+            
+            <div class="admin-form">
+                <h3>Weka Promo Codes Mpya</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="brand-select">Kampuni</label>
+                        <select id="brand-select">
+                            <option value="melbet">MELBET</option>
+                            <option value="1xbet">1XBET</option>
+                            <option value="starz">888Starz</option>
+                            <option value="paripesa">PARIPESA</option>
+                            <option value="helabet">HELABET</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="promo-code">Promo Code</label>
+                        <input type="text" id="promo-code" placeholder="Weka code mpya">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="promo-desc">Maelezo</label>
+                        <input type="text" id="promo-desc" placeholder="Maelezo mafupi">
+                    </div>
+                </div>
+                
+                <div class="actions">
+                    <button class="btn btn-primary" id="save-promo-btn">
+                        <i class="fas fa-save"></i> Hifadhi Promo Code
+                    </button>
+                    <button class="btn btn-secondary" id="reset-form-btn">
+                        <i class="fas fa-times"></i> Safisha Fomu
+                    </button>
+                </div>
+            </div>
+            
+            <h3>Promo Codes Zilizopo</h3>
+            <div class="grid" id="admin-promo-grid">
+                <!-- List ya promo codes za sasa -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tickson Betting Affiliates</h3>
+                    <p>Official promo codes za betting Tanzania. Pata bonus ya kwanza kwenye kampuni bora za betting.</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/message/QYQBEKJ4XMM5O1" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Mawasiliano</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> Affiliates: 0657410718</li>
+                        <li><i class="fas fa-money-bill-wave"></i> Deposite: +255 654 778 055</li>
+                        <li><i class="fas fa-envelope"></i> Email: info@ticksonnbetting.com</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Kampuni Zetu</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">MELBET Tanzania</a></li>
+                        <li><a href="#">1XBET Official</a></li>
+                        <li><a href="#">888Starz Promo</a></li>
+                        <li><a href="#">PARIPESA Bonus</a></li>
+                        <li><a href="#">HELABET Tanzania</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                © <span id="year"></span> Tickson Betting Affiliates — Haki zote zimehifadhiwa.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // Data za kuanzia
+        const initialPromoCodes = {
+            melbet: { 
+                code: "MEL9696", 
+                desc: "Tumia code hii kujiunga MELBET na kupata bonus ya 100%", 
+                active: true,
+                icon: "fas fa-fire"
+            },
+            "1xbet": { 
+                code: "T0606", 
+                desc: "Code ya kujiunga 1XBET. Bonus hadi 500,000 TZS", 
+                active: true,
+                icon: "fas fa-bolt"
+            },
+            starz: { 
+                code: "G4488", 
+                desc: "Code ya kujiunga 888Starz. Pata bonus ya kwanza", 
+                active: true,
+                icon: "fas fa-star"
+            },
+            paripesa: { 
+                code: "ELON", 
+                desc: "Code ya kujiunga PARIPESA. Bonus maalum kwa wateja wetu", 
+                active: true,
+                icon: "fas fa-gem"
+            },
+            helabet: { 
+                code: "ELON", 
+                desc: "Code ya kujiunga HELABET. Pata offer maalum", 
+                active: true,
+                icon: "fas fa-rocket"
+            }
+        };
+
+        // Brand colors - rangi tofauti kwa kila kampuni
+        const brandColors = {
+            melbet: "#FF6B35",
+            "1xbet": "#00CED1",
+            starz: "#9C27B0",
+            paripesa: "#4CAF50",
+            helabet: "#FF9800"
+        };
+
+        const brandNames = {
+            melbet: "MELBET",
+            "1xbet": "1XBET",
+            starz: "888Starz",
+            paripesa: "PARIPESA",
+            helabet: "HELABET"
+        };
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('year').textContent = new Date().getFullYear();
+            
+            // Initialize data ikiwa haipo
+            if (!localStorage.getItem('promoCodes')) {
+                localStorage.setItem('promoCodes', JSON.stringify(initialPromoCodes));
+                localStorage.setItem('lastUpdated', new Date().toLocaleString('sw-TZ'));
+            }
+            
+            // Load promo codes
+            loadPromoCodes();
+            
+            // Setup admin features
+            setupAdminFeatures();
+            
+            // Add fade-in animation to cards
+            document.querySelectorAll('.card').forEach((card, index) => {
+                card.classList.add('fade-in');
+            });
+        });
+
+        // Load promo codes kwa wateja
+        function loadPromoCodes() {
+            const promoCodes = JSON.parse(localStorage.getItem('promoCodes'));
+            const grid = document.getElementById('promo-grid');
+            
+            grid.innerHTML = '';
+            
+            Object.keys(promoCodes).forEach(brand => {
+                if (promoCodes[brand].active) {
+                    const promo = promoCodes[brand];
+                    const card = createPromoCard(brand, promo.code, promo.desc, promo.icon);
+                    grid.appendChild(card);
+                }
+            });
+        }
+
+        // Create promo card
+        function createPromoCard(brand, code, desc, icon) {
+            const card = document.createElement('div');
+            card.className = 'card fade-in';
+            card.innerHTML = `
+                <div class="card-icon">
+                    <i class="${icon}"></i>
+                </div>
+                <div class="brand" style="background: ${brandColors[brand]}">${brandNames[brand]}</div>
+                <h3 class="title">${brandNames[brand]} — Official Promo</h3>
+                <div class="desc">${desc}</div>
+                <div class="promo-container">
+                    <div class="promo">
+                        <code>${code}</code>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="copy" data-code="${code}">
+                        <i class="far fa-copy"></i> Kopi Code
+                    </button>
+                </div>
+            `;
+            
+            // Add copy functionality
+            const copyBtn = card.querySelector('.copy');
+            copyBtn.addEventListener('click', function() {
+                copyToClipboard(code, `${brandNames[brand]} Code`);
+            });
+            
+            return card;
+        }
+
+        // Setup admin features
+        function setupAdminFeatures() {
+            // Admin toggle
+            document.getElementById('admin-toggle').addEventListener('click', function(e) {
+                e.preventDefault();
+                document.getElementById('admin-panel').style.display = 'block';
+                loadAdminPromoCodes();
+            });
+            
+            // Close admin panel
+            document.getElementById('close-admin').addEventListener('click', function() {
+                document.getElementById('admin-panel').style.display = 'none';
+            });
+            
+            // Save promo code
+            document.getElementById('save-promo-btn').addEventListener('click', savePromoCode);
+            
+            // Reset form
+            document.getElementById('reset-form-btn').addEventListener('click', resetForm);
+        }
+
+        // Load admin promo codes
+        function loadAdminPromoCodes() {
+            const promoCodes = JSON.parse(localStorage.getItem('promoCodes'));
+            const grid = document.getElementById('admin-promo-grid');
+            
+            grid.innerHTML = '';
+            
+            Object.keys(promoCodes).forEach(brand => {
+                const promo = promoCodes[brand];
+                const card = createAdminPromoCard(brand, promo.code, promo.desc, promo.active, promo.icon);
+                grid.appendChild(card);
+            });
+        }
+
+        // Create admin promo card
+        function createAdminPromoCard(brand, code, desc, active, icon) {
+            const card = document.createElement('div');
+            card.className = 'card';
+            card.innerHTML = `
+                <div class="card-icon">
+                    <i class="${icon}"></i>
+                </div>
+                <div class="brand" style="background: ${brandColors[brand]}">${brandNames[brand]}</div>
+                <h3 class="title">${brandNames[brand]}</h3>
+                <div class="desc">${desc}</div>
+                <div class="promo-container">
+                    <div class="promo">
+                        <code>${code}</code>
+                    </div>
+                </div>
+                <div class="actions">
+                    <button class="btn ${active ? 'btn-secondary' : 'btn-primary'}" data-action="toggle" data-brand="${brand}">
+                        <i class="fas ${active ? 'fa-eye-slash' : 'fa-eye'}"></i> ${active ? 'Ficha' : 'Onesha'}
+                    </button>
+                </div>
+            `;
+            
+            // Add toggle functionality
+            const toggleBtn = card.querySelector('[data-action="toggle"]');
+            toggleBtn.addEventListener('click', function() {
+                togglePromoCode(brand);
+            });
+            
+            return card;
+        }
+
+        // Save promo code
+        function savePromoCode() {
+            const brand = document.getElementById('brand-select').value;
+            const code = document.getElementById('promo-code').value.trim();
+            const desc = document.getElementById('promo-desc').value.trim();
+            
+            if (!code) {
+                showToast('Tafadhali weka promo code', 'warning');
+                return;
+            }
+            
+            const promoCodes = JSON.parse(localStorage.getItem('promoCodes'));
+            promoCodes[brand] = {
+                code: code,
+                desc: desc || `Tumia code hii kujiunga ${brandNames[brand]}`,
+                active: true,
+                icon: promoCodes[brand]?.icon || initialPromoCodes[brand].icon
+            };
+            
+            localStorage.setItem('promoCodes', JSON.stringify(promoCodes));
+            localStorage.setItem('lastUpdated', new Date().toLocaleString('sw-TZ'));
+            
+            // Update both views
+            loadPromoCodes();
+            loadAdminPromoCodes();
+            
+            // Reset form
+            resetForm();
+            
+            showToast('Promo code imehifadhiwa! Wateja wote wataiona sasa.', 'success');
+        }
+
+        // Toggle promo code
+        function togglePromoCode(brand) {
+            const promoCodes = JSON.parse(localStorage.getItem('promoCodes'));
+            promoCodes[brand].active = !promoCodes[brand].active;
+            
+            localStorage.setItem('promoCodes', JSON.stringify(promoCodes));
+            localStorage.setItem('lastUpdated', new Date().toLocaleString('sw-TZ'));
+            
+            // Update both views
+            loadPromoCodes();
+            loadAdminPromoCodes();
+            
+            const status = promoCodes[brand].active ? 'imeoneshwa' : 'imefichwa';
+            showToast(`Promo code ya ${brandNames[brand]} ${status}`, 'info');
+        }
+
+        // Reset form
+        function resetForm() {
+            document.getElementById('promo-code').value = '';
+            document.getElementById('promo-desc').value = '';
+        }
+
+        // Copy to clipboard
+        function copyToClipboard(text, label) {
+            navigator.clipboard.writeText(text).then(() => {
+                showToast(`"${text}" imenakiliwa!`, 'success');
+            }).catch(err => {
+                showToast('Imeshindwa kunakili code', 'error');
+            });
+        }
+
+        // Show toast notification
+        function showToast(message, type = 'info') {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            
+            // Set color based on type
+            if (type === 'success') {
+                toast.style.background = 'var(--success)';
+            } else if (type === 'warning') {
+                toast.style.background = 'var(--warning)';
+            } else if (type === 'error') {
+                toast.style.background = 'var(--danger)';
+            } else {
+                toast.style.background = 'var(--secondary)';
+            }
+            
+            // Show toast
+            toast.classList.add('show');
+            
+            // Hide after 3 seconds
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                e.preventDefault();
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
